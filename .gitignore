@@ -1,0 +1,11 @@
+.env
+*.db
+uploads/
+__pycache__/
+.vscode/
+.idea/
+.DS_Store
+*.docx
+*.pdf
+!Enhanced_*.docx
+!Tailored_*.docx
